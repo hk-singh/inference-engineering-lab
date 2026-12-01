@@ -31,6 +31,8 @@ python -m ch03.roofline --quick                                # CPU smoke test
 | `ch03/roofline.py` | matmul, decode-shaped and elementwise ops plotted against the GPU roofline |
 | `results/<gpu>/` | measurements and plots from real runs |
 | `tests/` | `pytest` |
+| `.claude/skills/socratic-tutor/` | Jane Street's [Socratic tutor skill](https://github.com/janestreet/agent_skills) (MIT): say "teach me …" or "quiz me on …" |
+| `TUTOR_STATE.md` | saved tutoring progress, one section per topic |
 
 ```bash
 python ch02/kv_cache_calc.py --model Qwen/Qwen3-30B-A3B --context 128000 --batch 8
